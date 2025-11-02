@@ -1,0 +1,29 @@
+# Virtual Environment
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Temporary files
+*_temp.wav
+*.wav.tmp
+
+# Output files
+output.srt
+*.srt
+
+# Sample/test files
+sample.mp4
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
